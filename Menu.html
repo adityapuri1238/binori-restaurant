@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pure Veg Indian Restaurant Menu</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+ 
+        *{
+            padding: 0%;
+            margin: 0%;
+            background-color: #f9f9f9;
+        }
+
+        .container{
+
+            background-color: #333;
+            color:white;
+            text-decoration:none;
+            padding: 15px;
+           
+            text-align: center;
+           
+        }
+
+        .container a{
+
+            text-decoration: none;
+            color:rgb(57, 57, 213);
+            padding:8px 15px;
+            margin: 3px;
+
+        }
+
+
+        .container :hover{
+
+            background-color:blue;
+            color:white;
+        }
+
+        body {
+            background-color: #faf7f2;
+            color: #2c2c2c;
+            padding: 20px;
+        }
+
+        .menu-container {
+            max-width: 900px;
+            margin: 0 auto;
+            background: #ffffff;
+            padding: 35px;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+            border-top: 8px solid #1b7a3d;
+        }
+
+        
+        .menu-header {
+            text-align: center;
+            border-bottom: 2px dashed #d4c5b3;
+            padding-bottom: 20px;
+            margin-bottom: 30px;
+        }
+
+        .pure-veg-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background-color: #e8f5e9;
+            color: #1b7a3d;
+            font-weight: bold;
+            padding: 6px 14px;
+            border-radius: 20px;
+            font-size: 14px;
+            margin-bottom: 10px;
+            border: 1px solid #1b7a3d;
+        }
+
+        .menu-header h1 {
+            font-size: 32px;
+            color: #8b261d;
+            letter-spacing: 1px;
+        }
+
+        .menu-header p {
+            color: #666;
+            font-size: 14px;
+            margin-top: 5px;
+        }
+
+       
+        .veg-icon {
+            display: inline-flex;
+            justify-content: center;
+            align-items: center;
+            width: 16px;
+            height: 16px;
+            border: 1.5px solid #1b7a3d;
+            border-radius: 2px;
+            margin-right: 8px;
+            flex-shrink: 0;
+        }
+
+        .veg-icon::after {
+            content: "";
+            width: 8px;
+            height: 8px;
+            background-color: #1b7a3d;
+            border-radius: 50%;
+        }
+
+        
+        .menu-section {
+            margin-bottom: 30px;
+        }
+
+        .section-title {
+            font-size: 22px;
+            color: #8b261d;
+            border-bottom: 2px solid #f0e6d8;
+            padding-bottom: 8px;
+            margin-bottom: 18px;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        .menu-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(360px, 1fr));
+            gap: 20px;
+        }
+
+       
+        .menu-item {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            padding-bottom: 12px;
+            border-bottom: 1px dotted #ddd;
+        }
+
+        .item-info {
+            padding-right: 15px;
+        }
+
+        .item-name {
+            font-weight: 700;
+            font-size: 16px;
+            display: flex;
+            align-items: center;
+        }
+
+        .jain-tag {
+            font-size: 11px;
+            background-color: #fff3cd;
+            color: #856404;
+            padding: 2px 6px;
+            border-radius: 4px;
+            margin-left: 8px;
+            font-weight: 600;
+        }
+
+        .item-desc {
+            font-size: 13px;
+            color: #666;
+            margin-top: 4px;
+            margin-left: 24px;
+        }
+
+        .item-price {
+            font-weight: 700;
+            font-size: 16px;
+            color: #1b7a3d;
+            white-space: nowrap;
+        }
+
+        
+        .thali-box {
+            background-color: #fdf8f0;
+            border: 1.5px solid #e0c9a6;
+            border-radius: 8px;
+            padding: 20px;
+            margin-bottom: 30px;
+        }
+
+        .thali-box .menu-item {
+            border-bottom: none;
+            padding-bottom: 0;
+        }
+
+       
+        .menu-footer {
+            text-align: center;
+            font-size: 13px;
+            color: #777;
+            border-top: 1px solid #eee;
+            padding-top: 15px;
+        }
+
+        @media (max-width: 600px) {
+            .menu-grid {
+                grid-template-columns: 1fr;
+            }
+            .menu-container {
+                padding: 20px;
+            }
+        }
+    </style>
+    
+</head>
+<body>
+
+
+    <div class="container">
+
+        
+
+        <a href="Index.html">🏠Home</a>
+        <a href="Menu.html">🍽️Menu</a>
+        <a href="Rooms.html">🏨Rooms</a>
+        <a href="About.html">ℹ️About</a>
+        <a href="Contact.html">📞Contact</a>
+        <a href="Service.html">🔧Services</a>
+        <a href="Destination.html">📍Destinations</a>
+
+
+    </div>
+
+    <br>
+
+
+    <div class="menu-container">
+    
+    <header class="menu-header">
+        <div class="pure-veg-badge">
+            <span class="veg-icon" style="margin-right:0;"></span> 100% PURE VEGETARIAN
+        </div>
+    <h1>BINORI RESTAURANT</h1>
+        <p>Authentic Indian Vegetarian Cuisine • Jain & Swaminarayan Options Available</p>
+    </header>
+
+    
+    <section class="thali-box">
+        <h2 class="section-title" style="border:none; margin-bottom:10px;">Signature Thali</h2>
+        <div class="menu-item">
+            <div class="item-info">
+                <div class="item-name">
+                    <span class="veg-icon"></span> Special Gujarati / Punjabi Veg Thali
+                    <span class="jain-tag">Jain Available</span>
+                </div>
+                <div class="item-desc">2 Sabji, Dal/Kadhi, Steamed Rice, 4 Phulka Roti, Farsan, Sweet, Papad, Chaas & Salad</div>
+            </div>
+            <div class="item-price">₹240</div>
+        </div>
+    </section>
+
+    
+    <section class="menu-section">
+        <h2 class="section-title">Starters & Chaat</h2>
+        <div class="menu-grid">
+            <div class="menu-item">
+                <div class="item-info">
+                    <div class="item-name">
+                        <span class="veg-icon"></span> Paneer Tikka Dry
+                        <span class="jain-tag">Jain Available</span>
+                    </div>
+                    <div class="item-desc">Cottage cheese cubes marinated in yogurt and spices, roasted in tandoor</div>
+                </div>
+                <div class="item-price">₹220</div>
+            </div>
+
+            <div class="menu-item">
+                <div class="item-info">
+                    <div class="item-name">
+                        <span class="veg-icon"></span> Hara Bhara Kabab
+                    </div>
+                    <div class="item-desc">Crispy pan-fried patties made with spinach, green peas, and potatoes</div>
+                </div>
+                <div class="item-price">₹180</div>
+            </div>
+        </div>
+    </section>
+
+    
+    <section class="menu-section">
+        <h2 class="section-title">Main Course (Sabji)</h2>
+        <div class="menu-grid">
+            <div class="menu-item">
+                <div class="item-info">
+                    <div class="item-name">
+                        <span class="veg-icon"></span> Paneer Butter Masala
+                        <span class="jain-tag">Jain Available</span>
+                    </div>
+                    <div class="item-desc">Rich and creamy tomato-cashew gravy with soft paneer cubes</div>
+                </div>
+                <div class="item-price">₹250</div>
+            </div>
+
+            <div class="menu-item">
+                <div class="item-info">
+                    <div class="item-name">
+                        <span class="veg-icon"></span> Sev Tamatar
+                        <span class="jain-tag">Jain Available</span>
+                    </div>
+                    <div class="item-desc">Tangy Kathiyawadi tomato curry topped with crispy besan sev</div>
+                </div>
+                <div class="item-price">₹160</div>
+            </div>
+
+            <div class="menu-item">
+                <div class="item-info">
+                    <div class="item-name">
+                        <span class="veg-icon"></span> Dal Tadka
+                        <span class="jain-tag">Jain Available</span>
+                    </div>
+                    <div class="item-desc">Yellow lentils tempered with cumin, ghee, and aromatic spices</div>
+                </div>
+                <div class="item-price">₹150</div>
+            </div>
+
+            <div class="menu-item">
+                <div class="item-info">
+                    <div class="item-name">
+                        <span class="veg-icon"></span> Veg Kolhapuri
+                    </div>
+                    <div class="item-desc">Spicy mixed vegetable curry cooked in roasted coconut and red chili masala</div>
+                </div>
+                <div class="item-price">₹210</div>
+            </div>
+        </div>
+    </section>
+
+    
+    <section class="menu-section">
+        <h2 class="section-title">Roti & Rice</h2>
+        <div class="menu-grid">
+            <div class="menu-item">
+                <div class="item-info">
+                    <div class="item-name"><span class="veg-icon"></span> Butter Tandoori Roti</div>
+                    <div class="item-desc">Whole wheat flatbread baked in clay oven, brushed with butter</div>
+                </div>
+                <div class="item-price">₹35</div>
+            </div>
+
+            <div class="menu-item">
+                <div class="item-info">
+                    <div class="item-name"><span class="veg-icon"></span> Garlic Naan</div>
+                    <div class="item-desc">Leavened refined flour bread topped with minced garlic and coriander</div>
+                </div>
+                <div class="item-price">₹65</div>
+            </div>
+
+            <div class="menu-item">
+                <div class="item-info">
+                    <div class="item-name"><span class="veg-icon"></span> Jeera Rice</div>
+                    <div class="item-desc">Basmati rice tempered with cumin seeds and fresh coriander</div>
+                </div>
+                <div class="item-price">₹130</div>
+            </div>
+

@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+ <style>
+        
+        *{
+            padding: 0%;
+            margin: 0%;
+           
+        }
+
+        .wrapper{
+
+            background-color: #333;
+            color:white;
+            text-decoration:none;
+            padding: 15px;
+           
+            text-align: center;
+        }
+
+        .wrapper a{
+
+            text-decoration: none;
+            color:rgb(57, 57, 213);
+            padding:8px 15px;
+            margin: 3px;
+            background-color:white;
+
+        }
+
+        .wrapper :hover{
+
+            background-color:blue;
+            color:white;
+        }
+
+
+
+
+
+          * {
+      box-sizing: border-box;
+     
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    body {
+      background-color:aqua;
+      color: #333;
+      line-height: 1.6;
+    }
+
+    /* Header */
+    header {
+      background-color: #1e2a38;
+      color: #fff;
+      text-align: center;
+      padding: 40px 20px;
+    }
+
+    header h1 {
+      font-size: 2.2rem;
+      margin-bottom: 8px;
+    }
+
+    header p {
+      color: #cbd5e1;
+      font-size: 1rem;
+    }
+
+    
+    .container {
+      max-width: 1000px;
+      margin: 40px auto;
+      padding: 0 20px;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 30px;
+    }
+
+    
+    .card {
+      background: #fff;
+      padding: 30px;
+      border-radius: 8px;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.06);
+    }
+
+    .card h2 {
+      color: #1e2a38;
+      margin-bottom: 20px;
+      border-bottom: 2px solid #d4af37;
+      display: inline-block;
+      padding-bottom: 5px;
+    }
+
+    
+    .info-item {
+      margin-bottom: 18px;
+      
+    }
+
+    .info-item strong {
+      display: block;
+      color: #1e2a38;
+      font-size: 1.05rem;
+      
+      
+    }
+
+    .info-item a {
+      color: #0066cc;
+      text-decoration: none;
+    }
+
+    .info-item a:hover {
+      text-decoration: underline;
+    }
+
+    
+    .form-group {
+      margin-bottom: 15px;
+      
+      color:black;
+    }
+
+    label {
+      display: block;
+      margin-bottom: 5px;
+      font-weight: 600;
+      font-size: 0.95rem;
+      
+      color:black;
+    }
+
+    input, select, textarea {
+      width: 100%;
+      padding: 10px;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+      font-size: 1rem;
+    
+      color:black;
+    }
+
+    input:focus, select:focus, textarea:focus {
+      outline: none;
+      border-color: #d4af37;
+    }
+
+    button {
+      background-color: #1e2a38;
+      color: #fff;
+      border: none;
+      padding: 12px 20px;
+      font-size: 1rem;
+      border-radius: 5px;
+      cursor: pointer;
+      width: 100%;
+      transition: background 0.3s;
+    }
+
+    button:hover {
+      background-color: #d4af37;
+      color: white;
+      font-weight: bold;
+    }
+
+    /* Responsive Design for Mobile */
+    @media (max-width: 768px) {
+      .container {
+        grid-template-columns: 1fr;
+      }
+    }
+
+       
+    </style>
+
+
+</head>
+<body>
+
+
+
+     <div class="wrapper">
+
+        
+
+        <a href="Index.html">🏠Home</a>
+        <a href="Menu.html">🍽️Menu</a>
+        <a href="Rooms.html">🏨Rooms</a>
+        <a href="About.html">ℹ️About</a>
+        <a href="Contact.html">📞Contact</a>
+        <a href="Service.html">🔧Services</a>
+        <a href="Destination.html">📍Destinations</a>
+
+
+    </div>
+
+    
+
+  
+ 
+  <header>
+    <h1>Contact Binori Hotel</h1>
+    <p>We are available 24/7 to assist with reservations, events, and inquiries.</p>
+  </header>
+
+  <div class="container" style="text-align: center;">
+    
+   
+    <div class="card">
+      <h2>Get in Touch</h2>
+      
+      <div class="info-item">
+        <strong>📍 Hotel Address</strong>
+        <span>Sg Highway,Gujrat </span>
+      </div>
+
+      <div class="info-item">
+        <strong>📞 Front Desk & Reservations (24/7)</strong>
+        <a href="tel:+919104437195">+91 91044 37195</a>
+      </div>
+
+      <div class="info-item">
+        <strong>📱 WhatsApp Booking Desk</strong>
+        <a href="tel:+919825000000">+91 98250 00000</a>
+      </div>
+
+      <div class="info-item">
+        <strong>✉️ Email Support</strong>
+        <a href="mailto:Hotel_Binori_114@gmail.com">Hotel_Binori_114@gmail.com</a>
+      </div>
+
+      <div class="info-item">
+        <strong>🕒 Check-in / Check-out</strong>
+        <span>Check-in: 2:00 PM | Check-out: 11:00 AM</span>
+      </div>
+    </div>
+
+    
+    <div class="card">
+      <h2>Send a Message</h2>
+      <form action="#" method="POST">
+        <div class="form-group">
+          <label for="name">Full Name</label>
+          <input type="text" id="name" name="name" placeholder="Enter your name" required>
+        </div>
+
+        <div class="form-group">
+          <label for="email">Email Address</label>
+          <input type="email" id="email" name="email" placeholder="Enter your email" required>
+        </div>
+
+        <div class="form-group">
+          <label for="phone">Phone Number</label>
+          <input type="tel" id="phone" name="phone" placeholder="+91 98765 43210">
+        </div>
+
+        <div class="form-group">
+          <label for="subject">Inquiry Type</label>
+          <select id="subject" name="subject">
+            <option value="booking">Room Reservation</option>
+            <option value="banquet">Banquet / Event Booking</option>
+            <option value="restaurant">Restaurant Table</option>
+            <option value="feedback">General Question / Feedback</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="4" placeholder="How can we help you?" required></textarea>
+        </div>
+
+        <button type="submit">Send Inquiry</button>
+      </form>
+    </div>
+
+  </div>
+
+</body>
+</html>
